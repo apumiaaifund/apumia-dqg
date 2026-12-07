@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-dqg)](https://m8ven.ai/mcp/apumiaaifund/apumia-dqg?s=readme)
+
 <p align="center"><img src="assets/logo.svg" alt="APUMIA DQG" width="360"></p>
 
 ![PROVEN](https://shields.io)
